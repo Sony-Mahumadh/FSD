@@ -1,10 +1,10 @@
 // 1. Store details of at least five students in an array of objects
 const students = [
-  { name: "Aarav", marks: { math: 85, science: 90, english: 78 } },
-  { name: "Priya", marks: { math: 68, science: 72, english: 65 } },
-  { name: "Rohan", marks: { math: 45, science: 50, english: 48 } },
-  { name: "Sneha", marks: { math: 30, science: 35, english: 38 } },
-  { name: "Karthik", marks: { math: 92, science: 88, english: 95 } }
+  { name: "Sony", marks: { math: 85, science: 90, english: 78 } },
+  { name: "Ashu", marks: { math: 68, science: 72, english: 65 } },
+  { name: "Harshitha", marks: { math: 45, science: 50, english: 48 } },
+  { name: "Raziya", marks: { math: 30, science: 35, english: 38 } },
+  { name: "Charitha", marks: { math: 92, science: 88, english: 95 } }
 ];
 
 // 2. Functions to calculate total, percentage, and grade
