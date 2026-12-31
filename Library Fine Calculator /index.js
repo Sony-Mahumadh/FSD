@@ -2,10 +2,10 @@
 const { calculateFine } = require("./fineCalculator");
 
 const returns = [
-  { student: "Aarav", book: "Clean Code", dueDate: "2026-12-10", returnDate: "2026-12-15" },
-  { student: "Priya", book: "You Don't Know JS", dueDate: "2026-12-12", returnDate: "2026-12-12" },
-  { student: "Rohan", book: "Database Systems", dueDate: "2026-12-18", returnDate: "2026-12-16" },
-  { student: "Sneha", book: "Operating Systems", dueDate: "2026-12-01", returnDate: "2026-12-09" }
+  { student: "Sony", book: "Clean Code", dueDate: "2026-12-10", returnDate: "2026-12-15" },
+  { student: "Ashu", book: "You Don't Know JS", dueDate: "2026-12-12", returnDate: "2026-12-12" },
+  { student: "Harshitha", book: "Database Systems", dueDate: "2026-12-18", returnDate: "2026-12-16" },
+  { student: "Raziya", book: "Operating Systems", dueDate: "2026-12-01", returnDate: "2026-12-09" }
 ];
 
 const records = returns.map((entry) => {
